@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: mcqgenerator
+Version: 0.0.1
+Author: sneha
+Author-email: sneha@example.com
+Requires-Dist: langchain
+Requires-Dist: langchain-groq
+Requires-Dist: streamlit
+Requires-Dist: python-dotenv
+Requires-Dist: pypdf
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-dist

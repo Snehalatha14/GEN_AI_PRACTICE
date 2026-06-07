@@ -1,0 +1,6 @@
+MCQ,Choices,Correct
+Who coined the term 'machine learning' in 1959?,a: Alan Turing | b: Arthur Samuel | c: Donald Hebb | d: Tom M. Mitchell,b
+What was the name of the experimental 'learning machine' developed by Raytheon Company in the early 1960s?,a: Cybernet | b: Cybertron | c: Neuronet | d: Learntron,b
+"According to Tom M. Mitchell, what is required for a computer program to be said to 'learn' from experience?",a: Its performance at tasks must decrease with experience | b: Its performance at tasks must remain the same with experience | c: Its performance at tasks must improve with experience | d: Its performance at tasks is not related to experience,c
+What type of networks were introduced by Ian Goodfellow and others in 2014?,a: Recurrent Neural Networks | b: Convolutional Neural Networks | c: Generative Adversarial Networks | d: Autoencoders,c
+What game did AlphaGo win against top human players in using reinforcement learning techniques in 2016?,a: Chess | b: Checkers | c: Go | d: Poker,c
